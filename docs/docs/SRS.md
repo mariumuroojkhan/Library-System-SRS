@@ -5,7 +5,7 @@
 | Version | Date | Author | Approver | Change |
 |---|---|---|---|---|
 | 0.1 | 07-Dec-2026 | Student | | Initial draft of 13 requirements |
-
+| 1.0 | 07-Dec-2026 | Student | Library Director | Baseline approved |
 ## Requirements
 
 | ID | Requirement | MoSCoW | Source | Acceptance Criteria | Status |
